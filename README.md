@@ -12,4 +12,4 @@ Problem: demonstrate a luxury product discovery and operational workflow without
 ## Live deployment
 https://alberth-commerce-b01-farrellalberth-hues-projects.vercel.app
 
-QA: live browser verified search, wishlist, add to bag, sandbox checkout, stock decrement, inventory edit, fulfillment and reload persistence; 390px and 768px no horizontal overflow; no console errors observed. Local automated Chromium unavailable.
+QA: live browser verified search, wishlist, cart, checkout, stock decrement/edit, status and reload persistence, mobile/tablet overflow and console errors. Local automated Chromium unavailable.
